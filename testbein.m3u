@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="beIN1AR" tvg-name="beIN Sports 1 HD" tvg-logo="https://i.imgur.com/SXZ1F0z.png" group-title="beIN Sports Arabic",بين سبورت 1 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100001&extension=m3u8
+#EXTINF:-1 tvg-id="beIN2AR" tvg-name="beIN Sports 2 HD" tvg-logo="https://i.imgur.com/KLc2dXp.png" group-title="beIN Sports Arabic",بين سبورت 2 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100002&extension=m3u8
+#EXTINF:-1 tvg-id="beIN3AR" tvg-name="beIN Sports 3 HD" tvg-logo="https://i.imgur.com/Nq5mY7F.png" group-title="beIN Sports Arabic",بين سبورت 3 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100003&extension=m3u8
+#EXTINF:-1 tvg-id="beIN4AR" tvg-name="beIN Sports 4 HD" tvg-logo="https://i.imgur.com/G8tQv9W.png" group-title="beIN Sports Arabic",بين سبورت 4 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100004&extension=m3u8
+#EXTINF:-1 tvg-id="beIN5AR" tvg-name="beIN Sports 5 HD" tvg-logo="https://i.imgur.com/Vf6p9qR.png" group-title="beIN Sports Arabic",بين سبورت 5 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100005&extension=m3u8
+#EXTINF:-1 tvg-id="beIN6AR" tvg-name="beIN Sports 6 HD" tvg-logo="https://i.imgur.com/B7vLpZ1.png" group-title="beIN Sports Arabic",بين سبورت 6 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100006&extension=m3u8
+#EXTINF:-1 tvg-id="beIN7AR" tvg-name="beIN Sports 7 HD" tvg-logo="https://i.imgur.com/T4sKjM9.png" group-title="beIN Sports Arabic",بين سبورت 7 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100007&extension=m3u8
+#EXTINF:-1 tvg-id="beIN8AR" tvg-name="beIN Sports 8 HD" tvg-logo="https://i.imgur.com/P3rQ2qW.png" group-title="beIN Sports Arabic",بين سبورت 8 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100008&extension=m3u8
+#EXTINF:-1 tvg-id="beIN9AR" tvg-name="beIN Sports 9 HD" tvg-logo="https://i.imgur.com/S9mKjLd.png" group-title="beIN Sports Arabic",بين سبورت 9 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100009&extension=m3u8
+#EXTINF:-1 tvg-id="beIN10AR" tvg-name="beIN Sports 10 HD" tvg-logo="https://i.imgur.com/X5pF2qT.png" group-title="beIN Sports Arabic",بين سبورت 10 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100010&extension=m3u8
+#EXTINF:-1 tvg-id="beIN11AR" tvg-name="beIN Sports 11 HD" tvg-logo="https://i.imgur.com/Y8pF9qR.png" group-title="beIN Sports Arabic",بين سبورت 11 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100011&extension=m3u8
+#EXTINF:-1 tvg-id="beIN12AR" tvg-name="beIN Sports 12 HD" tvg-logo="https://i.imgur.com/Z5pF2qT.png" group-title="beIN Sports Arabic",بين سبورت 12 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100012&extension=m3u8
+#EXTINF:-1 tvg-id="beINNEWSAR" tvg-name="beIN Sports News" tvg-logo="https://i.imgur.com/Q7mKjLd.png" group-title="beIN Sports Arabic",بين سبورت نيوز
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100013&extension=m3u8
+#EXTINF:-1 tvg-id="beINMAX1AR" tvg-name="beIN Sports MAX 1 HD" tvg-logo="https://i.imgur.com/R8pF9qR.png" group-title="beIN Sports Arabic",بين سبورت ماكس 1 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100014&extension=m3u8
+#EXTINF:-1 tvg-id="beINMAX2AR" tvg-name="beIN Sports MAX 2 HD" tvg-logo="https://i.imgur.com/S9pF2qT.png" group-title="beIN Sports Arabic",بين سبورت ماكس 2 HD
+http://185.105.4.106:80/play/live.php?mac=00:1A:79:AA:BB:CC&stream=100015&extension=m3u8
